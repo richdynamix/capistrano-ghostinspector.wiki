@@ -1,3 +1,9 @@
+## v1.0.0 - 2015-11-18
+### Added
+- Enable/disable Google Analytics globally and across stages
+- Start URL now configurable
+- Set which task Ghost Inspector should run after manually
+
 ## v0.3.0 - 2015-11-12
 ### Added
 - Specify default tests/suites to run in each stage
