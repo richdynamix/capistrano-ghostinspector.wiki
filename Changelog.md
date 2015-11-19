@@ -1,3 +1,7 @@
+## v1.0.1 - 2015-11-19
+### Fixed
+- Fix issue with tests not running
+
 ## v1.0.0 - 2015-11-18
 ### Added
 - Enable/disable Google Analytics globally and across stages
